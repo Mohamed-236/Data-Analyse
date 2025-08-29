@@ -1,0 +1,13 @@
+Ce message d'erreur signifie que PowerShell empêche l'exécution des scripts pour des raisons de sécurité. C’est une protection par défaut de Windows.
+
+✅ Solution simple (temporaire, recommandée) :
+Ouvre PowerShell en tant qu’administrateur et exécute cette commande pour permettre temporairement l’exécution des scripts (juste pendant ta session PowerShell actuelle) :
+
+powershell
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+Ensuite, active ton environnement virtuel avec :
+
+powershell
+
+.\my_env\Scripts\Activate.ps1
